@@ -7,11 +7,11 @@ imgurl <- "heximage.png"
 
 s <- sticker(imgurl, package="CassowaryR", p_color = "firebrick", p_size=28, p_x=1,
              p_y = 1.6, h_fill="white",h_color="darkblue", p_family = "gochi",
-             s_x=1.1, s_y=0.9, s_width = 0.9, filename="hexfile.png", dpi = 600)
+             s_x=1.1, s_y=0.9, s_width = 0.8, filename="hexfile.png", dpi = 600)
 
 plot(s)
 
-usethis::use_logo("hexfile.png")
+#usethis::use_logo("hexfile.png")
 
 # 2nd choice
 #font_add_google("Monofett", "gochi")
